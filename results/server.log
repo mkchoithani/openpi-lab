@@ -1,0 +1,62 @@
+INFO:openpi.shared.download:Downloading gs://openpi-assets/checkpoints/pi0_aloha_sim to /root/.cache/openpi/openpi-assets/checkpoints/pi0_aloha_sim
+WARNING:openpi.shared.download:gsutil not found, falling back to gcsfs. This may fail if GCP credentials are not configured correctly.
+INFO:tqdm_loggable.tqdm_logging:Progress on: -/12014114663 rate:- remaining:? elapsed:00:00 postfix:-
+INFO:tqdm_loggable.tqdm_logging:Progress on: 2.34GiB/11.2GiB rate:286,068,294.6iB/s remaining:00:33 elapsed:00:10 postfix:-
+INFO:tqdm_loggable.tqdm_logging:Progress on: 5.10GiB/11.2GiB rate:294,652,142.6iB/s remaining:00:22 elapsed:00:20 postfix:-
+INFO:tqdm_loggable.tqdm_logging:Progress on: 7.51GiB/11.2GiB rate:246,465,619.5iB/s remaining:00:16 elapsed:00:30 postfix:-
+INFO:tqdm_loggable.tqdm_logging:Progress on: 9.18GiB/11.2GiB rate:168,383,075.7iB/s remaining:00:12 elapsed:00:40 postfix:-
+INFO:tqdm_loggable.tqdm_logging:Progress on: 10.4GiB/11.2GiB rate:120,828,530.8iB/s remaining:00:07 elapsed:00:50 postfix:-
+INFO:tqdm_loggable.tqdm_logging:Progress on: 11.2GiB/11.2GiB rate:70,298,408.6iB/s remaining:00:00 elapsed:01:00 postfix:-
+INFO:tqdm_loggable.tqdm_logging:Progress on: 11.2GiB/11.2GiB rate:70,298,408.6iB/s remaining:00:00 elapsed:01:00 postfix:-
+INFO:root:Loading model...
+INFO:2026-12-06 21:16:26,772:jax._src.xla_bridge:925: Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:jax._src.xla_bridge:Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:2026-12-06 21:16:26,773:jax._src.xla_bridge:925: Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+INFO:jax._src.xla_bridge:Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+INFO:absl:orbax-checkpoint version: 0.11.13
+INFO:absl:Created BasePyTreeCheckpointHandler: use_ocdbt=True, use_zarr3=False, pytree_metadata_options=PyTreeMetadataOptions(support_rich_types=False), array_metadata_store=<orbax.checkpoint._src.metadata.array_metadata_store.Store object at 0x7ead12edead0>
+INFO:absl:Restoring checkpoint from /root/.cache/openpi/openpi-assets/checkpoints/pi0_aloha_sim/params.
+INFO:absl:[thread=MainThread] Failed to get flag value for EXPERIMENTAL_ORBAX_USE_DISTRIBUTED_PROCESS_ID.
+INFO:absl:[process=0][thread=MainThread] No metadata found for any process_index, checkpoint_dir=/root/.cache/openpi/openpi-assets/checkpoints/pi0_aloha_sim/params. time elapsed=0.0009319782257080078 seconds. If the checkpoint does not contain jax.Array then it is expected. If checkpoint contains jax.Array then it should lead to an error eventually; if no error is raised then it is a bug.
+INFO:absl:[process=0] /jax/checkpoint/read/bytes_per_sec: 805.4 MiB/s (total bytes: 6.0 GiB) (time elapsed: 7 seconds) (per-host)
+INFO:absl:Finished restoring checkpoint in 7.67 seconds from /root/.cache/openpi/openpi-assets/checkpoints/pi0_aloha_sim/params.
+INFO:root:Norm stats not found in /root/openpi/assets/pi0_aloha_sim/lerobot/aloha_sim_transfer_cube_human, skipping.
+INFO:root:Loaded norm stats from /root/.cache/openpi/openpi-assets/checkpoints/pi0_aloha_sim/assets/lerobot/aloha_sim_transfer_cube_human
+INFO:root:Creating server (host: f17d3809db62, ip: 172.16.80.2)
+INFO:websockets.server:server listening on 0.0.0.0:8000
+ERROR:websockets.server:opening handshake failed
+Traceback (most recent call last):
+  File "/root/openpi/.venv/lib/python3.11/site-packages/websockets/http11.py", line 138, in parse
+    request_line = yield from parse_line(read_line)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/openpi/.venv/lib/python3.11/site-packages/websockets/http11.py", line 314, in parse_line
+    raise EOFError("line without CRLF")
+EOFError: line without CRLF
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/openpi/.venv/lib/python3.11/site-packages/websockets/server.py", line 545, in parse
+    request = yield from Request.parse(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/openpi/.venv/lib/python3.11/site-packages/websockets/http11.py", line 140, in parse
+    raise EOFError("connection closed while reading HTTP request line") from exc
+EOFError: connection closed while reading HTTP request line
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/openpi/.venv/lib/python3.11/site-packages/websockets/asyncio/server.py", line 356, in conn_handler
+    await connection.handshake(
+  File "/root/openpi/.venv/lib/python3.11/site-packages/websockets/asyncio/server.py", line 207, in handshake
+    raise self.protocol.handshake_exc
+websockets.exceptions.InvalidMessage: did not receive a valid HTTP request
+INFO:websockets.server:connection open
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 41300) opened
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 41300) closed
+INFO:websockets.server:connection open
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 49602) opened
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 49602) closed
+INFO:websockets.server:connection open
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 52102) opened
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 52102) closed

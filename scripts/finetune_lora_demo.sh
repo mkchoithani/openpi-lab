@@ -12,6 +12,13 @@
 #   5. serve it  serve_policy.sh pi0_libero_low_mem_finetune <ckpt dir>  then eval_libero.sh
 set -euo pipefail
 . /etc/profile.d/50-openpi-lab.sh
+# The dataset is ~35 GB in 1,699 files; Hugging Face rate-limits anonymous downloads (HTTP 429).
+# Create a free HF account -> Settings -> Access Tokens (read), then on the pod: huggingface-cli login
+# (or export HF_TOKEN=... in your own terminal). Never commit the token.
+if [ -z "${HF_TOKEN:-}" ] && [ ! -f /root/.cache/huggingface/token ]; then
+  echo "WARNING: no Hugging Face token; the 35 GB dataset download will likely hit HTTP 429 rate limits."
+  echo "         Run: cd ~/openpi && uv run huggingface-cli login     (paste a read token)"
+fi
 STEPS=${1:-200}; BATCH=${2:-16}; FRAMES=${3:-20000}
 CFG=pi0_libero_low_mem_finetune; EXP=lab_demo
 OUT=$OPENPI_LAB/results/finetune; mkdir -p "$OUT"
@@ -19,7 +26,9 @@ serve_policy.sh stop >/dev/null 2>&1 || true      # training needs the whole GPU
 cd "$OPENPI_DIR"
 export HF_HOME=/root/.cache/huggingface
 echo "[1+2] dataset + normalisation stats ($FRAMES frames)"; t=$(date +%s)
-uv run scripts/compute_norm_stats.py --config-name $CFG --max-frames "$FRAMES" 2>&1 | tail -5 | tee "$OUT/norm_stats.log"
+uv run scripts/compute_norm_stats.py --config-name $CFG --max-frames "$FRAMES" > "$OUT/norm_stats.log" 2>&1 \
+  || { tail -4 "$OUT/norm_stats.log"; echo "norm stats failed (429 = add a Hugging Face token, see top of this script)"; exit 1; }
+tail -3 "$OUT/norm_stats.log"
 echo "    took $(( $(date +%s) - t ))s"
 echo "[3] LoRA training: $STEPS steps, batch $BATCH"; t=$(date +%s)
 XLA_PYTHON_CLIENT_MEM_FRACTION=0.9 uv run scripts/train.py $CFG --exp-name=$EXP --overwrite \

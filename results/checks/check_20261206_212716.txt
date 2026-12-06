@@ -1,0 +1,14 @@
+openpi lab check — 2026-12-06T21:27:16Z
+==========================================================================
+PASS           Ubuntu                       Ubuntu 22.04.4 LTS
+PASS           GPU                          NVIDIA A40, 46068 MiB, 595.112.07
+PASS           GPU memory for LoRA          46068 MiB (> 22.5 GB needed for LoRA, > 8 GB for inference)
+PASS           NVIDIA EGL (MuJoCo)          headless GPU rendering available
+PASS           openpi repo                  215abfb (2026-08-24)
+PASS           openpi env (JAX)             jax 0.5.3 gpu
+PASS           LIBERO env (py3.8)           6 task suites
+PASS           ALOHA sim env (py3.10)       TransferCube renders (480, 640, 3) via EGL
+PASS           checkpoint pi05_libero       12G cached
+PASS           checkpoint pi0_aloha_sim     12G cached
+==========================================================================
+SUMMARY: 10 PASS, 0 FAIL, 0 NOT INSTALLED   (report: /root/openpi_lab/results/checks/check_20261206_212716.txt)

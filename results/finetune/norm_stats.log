@@ -1,0 +1,5 @@
+  File "/root/openpi/.venv/lib/python3.11/site-packages/huggingface_hub/utils/_http.py", line 482, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 429 Client Error: Too Many Requests for url: https://huggingface.co/api/datasets/physical-intelligence/libero/xet-read-token/9dfa69510ea9e1613fc54112bc706444b686a231 (Request ID: Root=1-6b15d30d-4f69d9782e275e7f2e36b4a3;51403252-cdc9-46d6-8318-5e0cb1601336)
+
+We had to rate limit your IP (194.68.245.46). To continue using our service, create a HF account or login to your existing account, and make sure you pass a HF_TOKEN if you're using the API.

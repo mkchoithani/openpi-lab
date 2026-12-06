@@ -12,3 +12,4 @@
 | `Norm stats not found in ~/openpi/assets/...` while serving | normal for downloaded checkpoints; stats load from the checkpoint's own `assets/` | harmless (the next log line says they were loaded) |
 | `create-pod` 400 "no instances" | GPU taken between the stock read and the create | try the next GPU in the skill's order or the other cloud |
 | very low success on a new task (e.g. ALOHA Insertion) | fine-tuned checkpoints are specialists | expected; fine-tune on demos of that task |
+| `429 Client Error: Too Many Requests` from huggingface.co during fine-tuning | the LIBERO training set is ~35 GB in 1,699 files; anonymous downloads are rate-limited per IP (we got 25 GB before the block) | free Hugging Face account → read token → on the pod `cd ~/openpi && uv run huggingface-cli login`; never commit the token |

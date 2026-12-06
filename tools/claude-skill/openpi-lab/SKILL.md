@@ -52,3 +52,11 @@ Load `runpod:runpod-mcp` first. Quote the price, then create:
 - **Server defaults** (`scripts/serve_policy.py`): `--env LIBERO` → `pi05_libero` (π0.5); `--env ALOHA_SIM` → `pi0_aloha_sim` (π0); `--env DROID` → `pi05_droid`.
 - **LoRA demo config:** `pi0_libero_low_mem_finetune` (pi0_base + gemma_2b_lora + gemma_300m_lora). Dataset: `physical-intelligence/libero` (HF, LeRobot).
 - **Separate environments:** keep the three Python environments apart (3.11 server, 3.8 LIBERO, 3.10 ALOHA); they only talk over the websocket.
+- **Fine-tuning needs a Hugging Face token:** the `physical-intelligence/libero` training set (~35 GB, 1,699 files) gets HTTP 429 rate-limited without one. The user must create a free read token and run `uv run huggingface-cli login` on the pod themselves; never handle or commit the token.
+
+## Verified results (2026-12-06, A40)
+- `check_openpi_lab.sh`: 10/10 PASS.
+- LIBERO `libero_spatial` with π0.5: **95%** (19/20, 2 trials per task). The one failure was the "bowl in the top drawer" task.
+- ALOHA TransferCube with π0: 20% (1/5), 40% (4/10) at the 300-step limit; 50% (5/10) at 400 steps. The policy is stochastic, so use many episodes.
+- Walkthrough: π0.5 has 3.35 B parameters and returns 10×7 actions at ~141 ms per call; π0 has 3.24 B parameters and returns 50×14 actions at ~138 ms. The first call takes ~50 s (JIT compilation).
+- LoRA demo: **not yet run**. The dataset download hit the HF 429 limit.

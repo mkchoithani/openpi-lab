@@ -1,0 +1,250 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /root/openpi/examples/libero/.venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+INFO:root:Task suite: libero_spatial
+INFO:root:Waiting for server at ws://0.0.0.0:8000...
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  0%|          | 0/10 [00:00<?, ?it/s]/root/openpi/examples/libero/.venv/lib/python3.8/site-packages/numba/np/arraymath.py:3845: DeprecationWarning: `np.MachAr` is deprecated (NumPy 1.22).
+  @overload(np.MachAr)
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+
+  0%|          | 0/2 [00:00<?, ?it/s][AINFO:root:
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+INFO:root:Starting episode 1...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 1
+INFO:root:# successes: 1 (100.0%)
+
+ 50%|█████     | 1/2 [01:04<01:04, 64.24s/it][AINFO:root:
+Task: pick up the black bowl between the plate and the ramekin and place it on the plate
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 2
+INFO:root:# successes: 2 (100.0%)
+
+100%|██████████| 2/2 [01:10<00:00, 30.39s/it][A100%|██████████| 2/2 [01:10<00:00, 35.46s/it]
+INFO:root:Current task success rate: 1.0
+INFO:root:Current total success rate: 1.0
+ 10%|█         | 1/10 [01:15<11:15, 75.05s/it][Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+
+  0%|          | 0/2 [00:00<?, ?it/s][AINFO:root:
+Task: pick up the black bowl next to the ramekin and place it on the plate
+INFO:root:Starting episode 1...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 3
+INFO:root:# successes: 3 (100.0%)
+
+ 50%|█████     | 1/2 [00:08<00:08,  8.64s/it][AINFO:root:
+Task: pick up the black bowl next to the ramekin and place it on the plate
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 4
+INFO:root:# successes: 4 (100.0%)
+
+100%|██████████| 2/2 [00:16<00:00,  8.40s/it][A100%|██████████| 2/2 [00:16<00:00,  8.43s/it]
+INFO:root:Current task success rate: 1.0
+INFO:root:Current total success rate: 1.0
+ 20%|██        | 2/10 [01:33<05:32, 41.60s/it][Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+
+  0%|          | 0/2 [00:00<?, ?it/s][AINFO:root:
+Task: pick up the black bowl from table center and place it on the plate
+INFO:root:Starting episode 1...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 5
+INFO:root:# successes: 5 (100.0%)
+
+ 50%|█████     | 1/2 [00:09<00:09,  9.49s/it][AINFO:root:
+Task: pick up the black bowl from table center and place it on the plate
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 6
+INFO:root:# successes: 6 (100.0%)
+
+100%|██████████| 2/2 [00:17<00:00,  8.88s/it][A100%|██████████| 2/2 [00:17<00:00,  8.97s/it]
+INFO:root:Current task success rate: 1.0
+INFO:root:Current total success rate: 1.0
+ 30%|███       | 3/10 [01:52<03:39, 31.36s/it][Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+
+  0%|          | 0/2 [00:00<?, ?it/s][AINFO:root:
+Task: pick up the black bowl on the cookie box and place it on the plate
+INFO:root:Starting episode 1...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 7
+INFO:root:# successes: 7 (100.0%)
+
+ 50%|█████     | 1/2 [00:08<00:08,  8.97s/it][AINFO:root:
+Task: pick up the black bowl on the cookie box and place it on the plate
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 8
+INFO:root:# successes: 8 (100.0%)
+
+100%|██████████| 2/2 [00:16<00:00,  8.26s/it][A100%|██████████| 2/2 [00:16<00:00,  8.37s/it]
+INFO:root:Current task success rate: 1.0
+INFO:root:Current total success rate: 1.0
+ 40%|████      | 4/10 [02:10<02:36, 26.12s/it][Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+
+  0%|          | 0/2 [00:00<?, ?it/s][AINFO:root:
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+INFO:root:Starting episode 1...
+INFO:root:Success: False
+INFO:root:# episodes completed so far: 9
+INFO:root:# successes: 8 (88.9%)
+
+ 50%|█████     | 1/2 [00:15<00:15, 15.00s/it][AINFO:root:
+Task: pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 10
+INFO:root:# successes: 9 (90.0%)
+
+100%|██████████| 2/2 [00:25<00:00, 12.33s/it][A100%|██████████| 2/2 [00:25<00:00, 12.73s/it]
+INFO:root:Current task success rate: 0.5
+INFO:root:Current total success rate: 0.9
+ 50%|█████     | 5/10 [02:37<02:11, 26.33s/it][Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+
+  0%|          | 0/2 [00:00<?, ?it/s][AINFO:root:
+Task: pick up the black bowl on the ramekin and place it on the plate
+INFO:root:Starting episode 1...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 11
+INFO:root:# successes: 10 (90.9%)
+
+ 50%|█████     | 1/2 [00:08<00:08,  8.53s/it][AINFO:root:
+Task: pick up the black bowl on the ramekin and place it on the plate
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 12
+INFO:root:# successes: 11 (91.7%)
+
+100%|██████████| 2/2 [00:16<00:00,  8.42s/it][A100%|██████████| 2/2 [00:16<00:00,  8.43s/it]
+INFO:root:Current task success rate: 1.0
+INFO:root:Current total success rate: 0.9166666666666666
+ 60%|██████    | 6/10 [02:55<01:34, 23.55s/it][Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+
+  0%|          | 0/2 [00:00<?, ?it/s][AINFO:root:
+Task: pick up the black bowl next to the cookie box and place it on the plate
+INFO:root:Starting episode 1...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 13
+INFO:root:# successes: 12 (92.3%)
+
+ 50%|█████     | 1/2 [00:08<00:08,  8.65s/it][AINFO:root:
+Task: pick up the black bowl next to the cookie box and place it on the plate
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 14
+INFO:root:# successes: 13 (92.9%)
+
+100%|██████████| 2/2 [00:16<00:00,  8.45s/it][A100%|██████████| 2/2 [00:16<00:00,  8.48s/it]
+INFO:root:Current task success rate: 1.0
+INFO:root:Current total success rate: 0.9285714285714286
+ 70%|███████   | 7/10 [03:13<01:05, 21.79s/it][Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+
+  0%|          | 0/2 [00:00<?, ?it/s][AINFO:root:
+Task: pick up the black bowl on the stove and place it on the plate
+INFO:root:Starting episode 1...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 15
+INFO:root:# successes: 14 (93.3%)
+
+ 50%|█████     | 1/2 [00:09<00:09,  9.80s/it][AINFO:root:
+Task: pick up the black bowl on the stove and place it on the plate
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 16
+INFO:root:# successes: 15 (93.8%)
+
+100%|██████████| 2/2 [00:20<00:00, 10.59s/it][A100%|██████████| 2/2 [00:20<00:00, 10.47s/it]
+INFO:root:Current task success rate: 1.0
+INFO:root:Current total success rate: 0.9375
+ 80%|████████  | 8/10 [03:35<00:43, 21.88s/it][Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+
+  0%|          | 0/2 [00:00<?, ?it/s][AINFO:root:
+Task: pick up the black bowl next to the plate and place it on the plate
+INFO:root:Starting episode 1...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 17
+INFO:root:# successes: 16 (94.1%)
+
+ 50%|█████     | 1/2 [00:08<00:08,  8.59s/it][AINFO:root:
+Task: pick up the black bowl next to the plate and place it on the plate
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 18
+INFO:root:# successes: 17 (94.4%)
+
+100%|██████████| 2/2 [00:17<00:00,  8.85s/it][A100%|██████████| 2/2 [00:17<00:00,  8.81s/it]
+INFO:root:Current task success rate: 1.0
+INFO:root:Current total success rate: 0.9444444444444444
+ 90%|█████████ | 9/10 [03:54<00:20, 20.94s/it][Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /root/openpi/third_party/libero/libero/datasets does not exist!
+
+  0%|          | 0/2 [00:00<?, ?it/s][AINFO:root:
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+INFO:root:Starting episode 1...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 19
+INFO:root:# successes: 18 (94.7%)
+
+ 50%|█████     | 1/2 [00:12<00:12, 12.78s/it][AINFO:root:
+Task: pick up the black bowl on the wooden cabinet and place it on the plate
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 20
+INFO:root:# successes: 19 (95.0%)
+
+100%|██████████| 2/2 [00:22<00:00, 11.03s/it][A100%|██████████| 2/2 [00:22<00:00, 11.29s/it]
+INFO:root:Current task success rate: 1.0
+INFO:root:Current total success rate: 0.95
+100%|██████████| 10/10 [04:18<00:00, 21.85s/it]100%|██████████| 10/10 [04:18<00:00, 25.83s/it]
+INFO:root:Total success rate: 0.95
+INFO:root:Total episodes: 20
+Exception ignored in: <function MjRenderContext.__del__ at 0x7c33e29e0820>
+Traceback (most recent call last):
+  File "/root/openpi/examples/libero/.venv/lib/python3.8/site-packages/robosuite/utils/binding_utils.py", line 199, in __del__
+    self.gl_ctx.free()
+  File "/root/openpi/examples/libero/.venv/lib/python3.8/site-packages/robosuite/renderers/context/egl_context.py", line 149, in free
+    EGL.eglMakeCurrent(EGL_DISPLAY, EGL.EGL_NO_SURFACE, EGL.EGL_NO_SURFACE, EGL.EGL_NO_CONTEXT)
+  File "/root/openpi/examples/libero/.venv/lib/python3.8/site-packages/OpenGL/error.py", line 230, in glCheckError
+    raise self._errorClass(
+OpenGL.raw.EGL._errors.EGLError: INFO:OpenGL.platform.ctypesloader:Failed to load library ( 'libGLU.so.0' ): libGLU.so.0: cannot open shared object file: No such file or directory
+EGLError(
+	err = EGL_NOT_INITIALIZED,
+	baseOperation = eglMakeCurrent,
+	cArguments = (
+		<OpenGL._opaque.EGLDisplay_pointer object at 0x7c33d58aa540>,
+		<OpenGL._opaque.EGLSurface_pointer object at 0x7c33ef93e5c0>,
+		<OpenGL._opaque.EGLSurface_pointer object at 0x7c33ef93e5c0>,
+		<OpenGL._opaque.EGLContext_pointer object at 0x7c33ef93e4c0>,
+	),
+	result = 0
+)
+Exception ignored in: <function EGLGLContext.__del__ at 0x7c33e29e0670>
+Traceback (most recent call last):
+  File "/root/openpi/examples/libero/.venv/lib/python3.8/site-packages/robosuite/renderers/context/egl_context.py", line 155, in __del__
+    self.free()
+  File "/root/openpi/examples/libero/.venv/lib/python3.8/site-packages/robosuite/renderers/context/egl_context.py", line 149, in free
+    EGL.eglMakeCurrent(EGL_DISPLAY, EGL.EGL_NO_SURFACE, EGL.EGL_NO_SURFACE, EGL.EGL_NO_CONTEXT)
+  File "/root/openpi/examples/libero/.venv/lib/python3.8/site-packages/OpenGL/error.py", line 230, in glCheckError
+    raise self._errorClass(
+OpenGL.raw.EGL._errors.EGLError: EGLError(
+	err = EGL_NOT_INITIALIZED,
+	baseOperation = eglMakeCurrent,
+	cArguments = (
+		<OpenGL._opaque.EGLDisplay_pointer object at 0x7c33d58aa540>,
+		<OpenGL._opaque.EGLSurface_pointer object at 0x7c33ef93e5c0>,
+		<OpenGL._opaque.EGLSurface_pointer object at 0x7c33ef93e5c0>,
+		<OpenGL._opaque.EGLContext_pointer object at 0x7c33ef93e4c0>,
+	),
+	result = 0
+)
