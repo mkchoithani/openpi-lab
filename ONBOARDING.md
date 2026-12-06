@@ -4,7 +4,7 @@ You need: Claude Code with the **Runpod MCP** signed in (`claude mcp add --trans
 then `/mcp`), a Runpod account with credit, an SSH key registered on Runpod, and VS Code with *Remote - SSH*.
 
 ```bash
-git clone <this repo url> ~/openpi_lab
+git clone https://github.com/mkchoithani/openpi-lab.git ~/openpi_lab
 ~/openpi_lab/tools/install_skill.sh        # copies the openpi-lab skill to ~/.claude/skills/ and prints your SSH public key
 ```
 1. Add the printed public key in Runpod → Settings → SSH Public Keys.
